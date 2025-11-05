@@ -1,0 +1,26 @@
+# --- Core AI / LLM ---
+google-generativeai   # Gemini API
+
+# --- Voice Input/Output ---
+pyttsx3               # Text to Speech
+SpeechRecognition     # Speech to Text
+pyaudio               # Microphone access (needed by SpeechRecognition)
+
+# --- System Control ---
+psutil                # Process handling (open/close apps)
+pyautogui             # Keyboard & mouse automation
+keyboard              # Hotkey listening
+
+# --- Web & APIs ---
+requests              # HTTP requests
+beautifulsoup4        # Web scraping (future feature)
+
+# --- GUI / Visualization (optional but useful) ---
+tk                   # Tkinter (default in Python, but mention)
+PyQt5                # Advanced GUI
+opencv-python         # Camera access / face recognition
+pillow                # Image processing
+
+# --- Data & Utilities ---
+numpy                 # For AI math/arrays
+pandas                # Data handling

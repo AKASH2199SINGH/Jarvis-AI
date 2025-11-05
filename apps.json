@@ -1,0 +1,18 @@
+{
+  "chrome": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "edge": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "firefox": "C:\\Program Files\\Mozilla Firefox\\firefox.exe",
+  "vscode": "C:\\Users\\akash singh\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+  "notepad": "notepad.exe",
+  "word": "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
+  "excel": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+  "powerpoint": "C:\\Program Files\\Microsoft Office\\root\\Office16\\POWERPNT.EXE",
+  "paint": "mspaint.exe",
+  "calculator": "calc.exe",
+  "vlc": "C:\\Program Files\\VideoLAN\\VLC\\vlc.exe",
+  "spotify": "C:\\Users\\akash singh\\AppData\\Roaming\\Spotify\\Spotify.exe",
+  "cmd": "cmd.exe",
+  "powershell": "C:\\Program Files\\WindowsPowerShell",
+  "explorer": "explorer.exe",
+  "camera": "microsoft.windows.camera:"
+}
